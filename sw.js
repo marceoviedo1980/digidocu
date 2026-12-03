@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "digidocu-";
-const CACHE_NAME = `${CACHE_PREFIX}v1-20260519-01`;
+const CACHE_NAME = `${CACHE_PREFIX}v1-20261203-01`;
 const LEGACY_CACHES = ["recetario-digital-manual-20260516-42"];
 
 const APP_SHELL = [
