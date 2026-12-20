@@ -60,3 +60,8 @@ Cambios hechos para evitar conflictos con otras PWAs:
 - `sw.js` usa caché propio con prefijo `digidocu-`.
 - El service worker ya no borra cachés de otras apps del mismo dominio GitHub Pages.
 - Versionado actualizado a `digidocu-20260519-01`.
+
+## © Derechos de autor
+
+© 2026 **Marcelo Oviedo Lazcano**. Todos los derechos reservados.
+Este código, su estructura y sus datos son obra del autor. **Prohibida su copia, modificación, distribución o presentación como obra propia sin autorización escrita.** Ver [LICENSE](LICENSE).
